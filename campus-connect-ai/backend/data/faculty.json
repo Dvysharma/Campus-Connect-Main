@@ -1,0 +1,10 @@
+[
+  {
+    "id": "f2eba00e-b703-4426-81bb-a4e02854b8cd",
+    "name": "Demo Faculty",
+    "email": "faculty@upes.ac.in",
+    "password_hash": "demo123",
+    "department": "Computer Science",
+    "created_at": "2025-09-29T01:16:01.494617"
+  }
+]
